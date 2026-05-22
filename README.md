@@ -1,0 +1,3 @@
+- Ejercicio 1: Ángel José Reyes Vásquez - 100091673
+- Ejercicio 2: Manuel De Jesús Rodríguez Mancebo - 100066302
+- Ejercicio 3: Deward Francisco Reyes Sosa - 100075688
